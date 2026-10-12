@@ -1,5 +1,10 @@
 # 쎈Lite
 
+> **쎈Lite는 쎈doc으로 통합되었습니다.** HWPX 이미지 용량 줄이기 기능은 이제 쎈doc의 **용량 줄이기** 화면에서 사용할 수 있습니다. 새 기능과 업데이트는 쎈doc으로 제공합니다.
+>
+> **[쎈doc 내려받기](https://github.com/HooniKims/ssen-doc/releases/latest)** · 쎈doc 저장소: https://github.com/HooniKims/ssen-doc
+
+
 HWPX 안의 JPEG·PNG 이미지를 일괄 최적화하여 새 문서로 저장하는 Windows 앱. AI, API 키, 한컴 설치, 인터넷 연결 없이 문서를 처리합니다. 업데이트 확인에만 인터넷을 사용합니다.
 
 ## 다운로드
