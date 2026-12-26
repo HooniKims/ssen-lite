@@ -11,6 +11,7 @@
     el('update-progress').hidden=!downloading;el('update-progress').value=value.progress;
     const labels={disabled:'개발 실행',checking:'확인 중…',downloading:`다운로드 ${value.progress}%`,installing:'설치 중…',ready:'재시작하여 설치',available:value.mode==='zip'?'새 ZIP 받기':'업데이트 받기'};
     el('update-action').textContent=labels[value.phase]||'새 버전 확인';
+    el('update-action').classList.toggle('busy',['checking','downloading','installing'].includes(value.phase));
     el('update-action').disabled=acting||['disabled','checking','downloading','installing'].includes(value.phase);
   }
   const openSettings=async()=>{el('update-dialog').showModal();render(await window.lite.updateState());};

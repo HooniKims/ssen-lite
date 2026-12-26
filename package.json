@@ -1,6 +1,6 @@
 {
   "name": "ssen-lite",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "HWPX 문서 속 이미지 용량을 일괄로 줄이는 오프라인 앱",
   "author": "HooniKim",
   "private": true,
@@ -37,6 +37,7 @@
       "app/**/*",
       "src/**/*",
       "assets/**/*",
+      "!assets/Ghanachocolate*",
       "package.json"
     ],
     "extraResources": [

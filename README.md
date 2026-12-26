@@ -1,6 +1,6 @@
 # 쎈Lite
 
-> **쎈Lite는 쎈doc으로 통합되었습니다.** HWPX 이미지 용량 줄이기 기능은 이제 쎈doc의 **용량 줄이기** 화면에서 사용할 수 있습니다. 새 기능과 업데이트는 쎈doc으로 제공합니다.
+> **쎈Lite는 쎈doc으로 통합되었습니다.** HWPX 이미지 용량 줄이기 기능은 이제 쎈doc의 **용량 줄이기** 화면에서 사용할 수 있습니다. 이번 1.1.1은 기존 쎈Lite 단독판 사용자를 위한 일회성 디자인 업데이트입니다.
 >
 > **[쎈doc 내려받기](https://github.com/HooniKims/ssen-doc/releases/latest)** · 쎈doc 저장소: https://github.com/HooniKims/ssen-doc
 
@@ -9,11 +9,11 @@ HWPX 안의 JPEG·PNG 이미지를 일괄 최적화하여 새 문서로 저장�
 
 ## 다운로드
 
-- [Windows 설치 파일](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.0/SsenLite-Setup-1.1.0.exe)
-- [설치 없이 실행하는 ZIP](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.0/SsenLite-1.1.0-x64.zip): 전체 압축 해제 후 `SsenLite.exe` 실행
+- [Windows 설치 파일](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.1/SsenLite-Setup-1.1.1.exe)
+- [설치 없이 실행하는 ZIP](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.1/SsenLite-1.1.1-x64.zip): 전체 압축 해제 후 `SsenLite.exe` 실행
 - [최신 릴리즈와 변경 내용](https://github.com/HooniKims/ssen-lite/releases/latest)
 
-Windows 10/11 x64용입니다. 설치형은 앱에서 새 버전을 확인하고 내려받을 수 있습니다.
+Windows 10/11 x64용입니다. 설치 파일에는 Windows 코드 서명이 없습니다. 파일을 실행하기 전에 릴리스에 첨부된 `SHA256SUMS.txt`와 다운로드한 파일의 SHA-256 값을 대조하세요.
 
 ## 예제로 살펴보기
 
@@ -49,7 +49,7 @@ HWPX 파일을 끌어 놓거나 파일 선택으로 추가합니다. 여러 문�
 
 ![사용 안내와 지원 범위](docs/showcase/05-guide.png)
 
-[소개용 스크린샷 7장 다운로드](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.0/SsenLite-Screenshots-1.1.0.zip)
+[소개용 스크린샷 7장 다운로드](https://github.com/HooniKims/ssen-lite/releases/download/v1.1.1/SsenLite-Screenshots-1.1.1.zip)
 
 ### 6. 목표 용량으로 줄이기
 
@@ -107,7 +107,7 @@ npm run dist
 
 ## 디자인과 업데이트
 
-쎈Pick의 가나초콜릿체, 회백색·초록색, 둥근 카드·버튼, 창 프레임과 설치 UI를 계승합니다. 앱 식별자는 `kr.hoonikim.ssenlite`이고 쎈Pick과 설치 및 업데이트가 분리됩니다.
+앱 화면은 쎈 시리즈 공통 디자인 v1.2를 따릅니다. 앱 식별자는 `kr.hoonikim.ssenlite`이고 쎈Pick과 설치 및 업데이트가 분리됩니다.
 
 쎈Pick과 같은 GitHub Releases + electron-updater 방식입니다. 전용 저장소는 [HooniKims/ssen-lite](https://github.com/HooniKims/ssen-lite)입니다. 자세한 배포 절차는 [RELEASING.md](RELEASING.md)에 있습니다.
 
@@ -118,5 +118,5 @@ npm run dist
 - [OpenHWP](https://github.com/openhwp/openhwp), MIT. `assets/OpenHWP-LICENSE.txt`.
 - [한컴 HWPX 구조](https://tech.hancom.com/hwpxformat/).
 - [sharp](https://sharp.pixelplumbing.com/), Apache-2.0.
-- 가나초콜릿체의 출처와 이용 조건: `assets/Ghanachocolate-NOTICE.txt`.
+- 에이투지체 Regular·SemiBold © 2026 PT&, SIL Open Font License 1.1. 로고는 에이투지체 SemiBold 글자 윤곽을 사용합니다. `assets/fonts/A2Z-OFL.txt`.
 - 설치 화면 Pretendard: `assets/Pretendard-LICENSE.txt`.

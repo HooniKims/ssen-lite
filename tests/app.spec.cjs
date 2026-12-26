@@ -15,7 +15,7 @@ test('desktop: demo, settings, real optimization, details and repeat save',async
   const {electron,page,temp}=await launch();const errors=[];page.on('pageerror',e=>errors.push(e.message));
   try{
     await expect(page.locator('h1').first()).toHaveText('한글 문서를 가볍게.');
-    expect(await page.locator('body').evaluate(el=>getComputedStyle(el).fontFamily)).toContain('Ghanachocolate');
+    expect(await page.locator('body').evaluate(el=>getComputedStyle(el).fontFamily)).toContain('A2Z');
     await screenshot(electron,'01-empty.png');
     await page.getByRole('button',{name:'예제 불러오기'}).click();await expect(page.locator('.document-row')).toHaveCount(1);
     await electron.evaluate(({dialog},folder)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[folder]});},temp);
